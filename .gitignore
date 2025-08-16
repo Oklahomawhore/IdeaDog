@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.log
+*.sqlite3
+*.db
+*.csv
+*.tsv
+*.tmp
+*.bak
+*.swp
+*.zip
+*.tar.gz
+*.rar
+*.7z
+.idea/
+.vscode/
+.env
+.env.*
+.DS_Store
+*.ipynb_checkpoints
+# Jupyter Notebook
+.ipynb_checkpoints/
+# VS Code
+.vscode/
+# OS files
+Thumbs.db
+.DS_Store
+# Test & coverage
+htmlcov/
+.coverage
+.tox/
+.pytest_cache/
+# Data & figures
+figures/
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.pdf
+*.svg
+# Arxiv metadata
+arxiv-metadata-oai-snapshot.json
+arxiv.zip
+# System files
+*.log
+system_demo.log
+idea_system.log
+# Others
+*.out
+*.aux
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.toc
+*.nav
+*.snm
+*.vrb
+*.blg
+*.bbl
+*.run.xml
